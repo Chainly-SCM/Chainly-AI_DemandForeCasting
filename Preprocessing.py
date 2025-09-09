@@ -10,7 +10,7 @@ def preprocess_for_model(df):
         df: Input DataFrame with raw data
 
     Returns:
-        df_processed: Processed DataFrame ready for model input
+        df_processed: Processed DataFrame ready for model input (with dt kept)
     """
 
     # Make a copy to avoid modifying original data
@@ -69,8 +69,8 @@ def preprocess_for_model(df):
     # Transform discount (convert from rate to percentage)
     df_processed["discount"] = 1 - df_processed["discount"]
 
-    # Remove unnecessary columns
-    columns_to_drop = ['hours_sale', 'hours_stock_status', 'dt', 'sale_amount']
+    # Remove unnecessary columns (but keep dt for splitting)
+    columns_to_drop = ['hours_sale', 'hours_stock_status', 'sale_amount']
     columns_to_drop = [col for col in columns_to_drop if col in df_processed.columns]
     df_processed = df_processed.drop(columns=columns_to_drop)
 
@@ -92,6 +92,6 @@ if __name__ == "__main__":
     # Save processed data
     processed_data.to_csv("processed_for_model.csv", index=False)
 
-    print(f"Data processed successfully!")
+    print(f"Data processed successfully")
     print(f"Input shape: {input_data.shape}")
     print(f"Output shape: {processed_data.shape}")
