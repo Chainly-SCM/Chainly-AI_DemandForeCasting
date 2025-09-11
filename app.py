@@ -284,7 +284,7 @@ def preprocess_for_model(df):
     return df_processed
 
 class ModelManager:
-    def __init__(self, scaler_path="scaler.pkl", model_path="best_model.txt"):
+    def __init__(self, scaler_path="scaler.pkl", model_path="best_model.pkl"):
         self.scaler = None
         self.model = None
         self.scaler_path = scaler_path
@@ -497,7 +497,7 @@ async def predict_sales(request: PredictionRequest):
             if not status["scaler_file_exists"]:
                 missing_files.append("scaler.pkl")
             if not status["model_file_exists"]:
-                missing_files.append("best_model.txt")
+                missing_files.append("best_model.pkl")
             
             error_msg = ""
             if missing_files:
@@ -531,7 +531,7 @@ async def predict_batch_sales(request: BatchPredictionRequest):
             if not status["scaler_file_exists"]:
                 missing_files.append("scaler.pkl")
             if not status["model_file_exists"]:
-                missing_files.append("best_model.txt")
+                missing_files.append("best_model.pkl")
             
             error_msg = ""
             if missing_files:
@@ -629,7 +629,7 @@ async def debug_model():
     """Debug endpoint to check model file contents"""
     try:
         scaler_exists = os.path.exists("scaler.pkl")
-        model_exists = os.path.exists("best_model.txt")
+        model_exists = os.path.exists("best_model.pkl")
         
         debug_info = {
             "scaler_file_exists": scaler_exists,
@@ -639,7 +639,7 @@ async def debug_model():
         
         if model_exists:
             try:
-                with open("best_model.txt", 'r', encoding='utf-8') as f:
+                with open("best_model.pkl", 'r', encoding='utf-8') as f:
                     content = f.read()
                     debug_info["model_file_preview"] = content[:200]
                     debug_info["model_file_size"] = len(content)
