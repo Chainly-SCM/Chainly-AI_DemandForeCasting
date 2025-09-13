@@ -1,4 +1,10 @@
-# AI Demand Forecasting System
+<div>
+  <img src="./assets/DevIgnite.png" width="150" align="left" />
+  <img src="./assets/Victories4.png" width="150" align="right" />
+</div>
+<br>
+<h1 align="center">AI Demand Forecasting System</h1>
+
 
 A comprehensive machine learning system for retail demand forecasting using LightGBM and FastAPI. This project provides both model training capabilities and a production-ready API for making sales predictions.
 
