@@ -458,7 +458,7 @@ class ModelManager:
 # Configuration
 DB_CONFIG = {
     'type': 'excel',
-    'path': 'eval_data_30000.xlsx'
+    'path': 'sample_data.xlsx'
 }
 
 # Initialize managers
