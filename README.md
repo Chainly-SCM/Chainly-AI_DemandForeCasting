@@ -3,7 +3,7 @@
   <img src="./assets/Victories4.png" width="150" align="right" />
 </div>
 <br>
-<h1 align="center">AI Demand Forecasting System</h1>
+<h1 align="center">Chainly - Demand Forecasting</h1>
 
 
 A comprehensive machine learning system for retail demand forecasting using LightGBM and FastAPI. This project provides both model training capabilities and a production-ready API for making sales predictions.
@@ -163,7 +163,7 @@ DB_CONFIG = {
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/DevIgnite-AI_DemandForeCasting.git
+   git clone https://github.com/ieee-victoris-4-0/DevIgnite-AI_DemandForeCasting.git
    cd DevIgnite-AI_DemandForeCasting
    ```
 
