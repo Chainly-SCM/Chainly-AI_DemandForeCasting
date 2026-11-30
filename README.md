@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/Chainly.png" alt="Chainly Logo" width="180"/>
+  <img src="assets/Chainly.png" alt="Chainly Logo" width="180"/>
 </p>
 
 <br>
@@ -291,5 +291,5 @@ This project is part of the Chainly initiative.
 ---
 
 <p align="center">
-  <img src="Assets/Logo.png" alt="Chainly Logo" width="180"/>
+  <img src="assets/Logo.png" alt="Chainly Logo" width="180"/>
 </p>
