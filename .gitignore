@@ -1,1 +1,15 @@
+# Data
+data/
 *.csv
+*.xlsx
+*.dat
+*.h5
+*.npy
+*.npz
+
+__pycache__
+
+.env
+
+
+.venv
